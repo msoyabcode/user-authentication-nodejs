@@ -1,0 +1,10 @@
+Create user account
+
+    mongoose  |
+    schema    | => user.js file
+    model     |
+
+    usercreate -> password -> hash
+    jwt token-> cokkie
+
+ login -> token -> decrypt -> email
